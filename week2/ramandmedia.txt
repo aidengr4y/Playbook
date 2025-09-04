@@ -1,0 +1,23 @@
+DIMM - RAM for desktops.
+SODIMM - RAM for laptops and UMPCs.
+COAST - L2 Cache on vintage machines.
+Ramdisk - RAM being used as volitile block (file) storage. Very low latency at the cost of being non-permenant, everything is erased when the power is lost.
+Swap/Pagefile - Block storage, or a file on block storage being used as RAM, works best on NVMEs or SSDs due to low latency.
+EEC - Error Correcting. the RAM itself fixes any corrupt data stored within it.
+
+
+
+
+HDD - Hard disk. Magnetic media, previously unusable beyond mainframes, at some point condensed into the size of a matchbox back in the 2000s, but normally comes in either 3.5 or 2.5 inch sizes. in odd cases you can find them in 1.8 inch or 1 inch sizes, but prepare for potential complications due to age as these form factors are considered obsolete. could exist in ATA, SATA, PATA formats.
+SSD - Solid State Disk. data is stored on silicon. As far as i'm aware they only exist in 2.5 using SATA.
+CF - Compact Flash, basically SSD before it matured. Silicon based.
+MS - Memory stick, Silicon based, SD but long and fancy.
+PCMCIA ATA Flash - CF before it was cool. pretty much just low-size silicon via ATA 
+Hybrid - SSD and HDD in the same shell. SSD typically used as cache for frequently accessed files, while the HDD is long term.
+SD + mSD - More silicon based media, smaller size. Still alive to this day. MicroSD is about as small as storage can go in physical size without being easy to lose after a drop and hard as hell to manufacture.
+Tape - Floppies are basically these on meth. Suprisingly high-capacity at indistrial reel implementations, but much worse at a consumer scale, however at consumer scale, they were basically the same thing as CDs, typically used for music, but also usable for storing programs. but excruciatingly slow and long-term oriented magnetic storage. one long strip of magnetic material.
+Vinyl - Details are sketchy without watching a whole youtube video, but at some point a single was released with some kind of C64-driven music video on the other side.
+Wax Records - Probably possible too just like Vinyl, but likely to be stubborn and pretentious too.
+Floppy - one thin disk of magnetic media. Slow in comparison to HDD but removable and changable while the system was on and not dreadfully slow like magnetic reel media.
+USB - We all know what a usb flash drive is. Generic plug-n-play silicon storage.
+CD,DVD - Media burned into mesmerizingly colorful refractive media, if you look hard enough under a light, you can see the dark inner circle of the media where data begins and ends. Gets less reliable the higher the speed it was burned at was.
